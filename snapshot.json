@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-09",
-  "updatedAt": "2026-12-09T17:33:07.575Z",
-  "exportedAt": "2026-12-09T17:39:52.465Z",
+  "dataAsOf": "2026-12-16",
+  "updatedAt": "2026-12-16T15:00:19.119Z",
+  "exportedAt": "2026-12-16T15:05:00.545Z",
   "districtCode": "ME-02",
   "data": {
     "DISTRICT": {
@@ -148,7 +148,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-07-09",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "confidence": "unconfirmed",
         "notes": "Permits (does not mandate) municipal-clerk-operated secured absentee drop boxes; locations/hours set locally."
       },
@@ -161,7 +161,7 @@
         "sourceType": "civic-nonprofit",
         "hierarchyLevel": 2,
         "dateAccessed": "2026-09-09",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "confidence": "high",
         "notes": "Marks Maine Question 1 (2025) as 'Defeated' at the Nov. 4, 2025 election. Used to correct the earlier assumption on this dashboard that the initiative had passed."
       },
@@ -1455,17 +1455,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-09-me02-auto",
-      "startedAt": "2026-12-09T17:33:03.147Z",
-      "completedAt": "2026-12-09T17:33:07.575Z",
+      "id": "run-2026-12-16-me02-auto",
+      "startedAt": "2026-12-16T15:00:16.268Z",
+      "completedAt": "2026-12-16T15:00:19.119Z",
       "triggerType": "scheduled",
       "sourcesChecked": 10,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-09 for ME-02. Sources checked: 10. LLM verifications: 10. 2 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-16 for ME-02. Sources checked: 10. LLM verifications: 10. 2 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-16T17:33:07.575Z",
+    "NEXT_REFRESH_AT": "2026-12-23T15:00:19.119Z",
     "WEEKLY_REPORT": {
       "id": "wr-me02-2026-w28",
       "periodStart": "2026-07-09",
